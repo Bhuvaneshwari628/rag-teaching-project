@@ -1,0 +1,15 @@
+Retrieval-Augmented Generation (RAG) is an approach in Generative AI where a language model is combined with an external knowledge source. Instead of relying only on the model’s internal training data, RAG retrieves relevant information from a document store and uses that information to generate more accurate and grounded answers.
+
+Embeddings are numerical vector representations of text. Two sentences that have similar meaning produce vectors that are close to each other in the embedding space. These embeddings allow the system to search and compare text efficiently using mathematical similarity rather than keyword matching. This makes retrieval more accurate even when queries are phrased differently.
+
+Hallucinations occur when a language model generates information that sounds correct but is factually wrong or unsupported by data. This happens because the model predicts text based on patterns rather than verified knowledge. As a result, it may create answers confidently even when it does not have the correct information.
+
+RAG reduces hallucinations by forcing the model to use retrieved context. Before generating an answer, the system retrieves the most relevant chunks from a dataset using embeddings and similarity search. The language model then uses only this context while generating the output. This ensures that answers are grounded in real data.
+
+A typical RAG workflow includes text chunking, embedding generation, vector indexing, similarity search, context assembly, and answer generation. Chunking breaks documents into smaller pieces. Embeddings transform each chunk into a numerical vector. A vector index stores these vectors for fast search. When a user asks a question, the system retrieves the top-k most relevant chunks and sends them to the language model.
+
+RAG is used widely in enterprise search, customer support bots, legal document assistants, healthcare knowledge systems, and personalized tutoring applications. Instead of retraining a model from scratch, organizations can simply update their knowledge base to keep the system accurate and current.
+
+One of the advantages of RAG is that it is scalable and easy to modify. Adding new documents immediately improves the system’s knowledge without requiring additional model training. This makes RAG extremely practical for real-world applications where information changes frequently.
+
+RAG also provides transparency. Because the retrieved context is shown to the user or stored in logs, teams can verify why the model produced a certain answer. This makes the system more trustworthy and easier to audit.
